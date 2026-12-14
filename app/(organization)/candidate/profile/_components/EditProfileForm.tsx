@@ -63,6 +63,7 @@ export function EducationCreationForm({ profile }: iAppProsProfile) {
       xAccountUrl: profile.xAccount ?? "",
       skills: profile.skills ?? [],
       location: profile.location ?? "",
+      websiteUrl : profile.website ?? ""
     },
   });
 
@@ -339,6 +340,7 @@ export function EducationCreationForm({ profile }: iAppProsProfile) {
                       <Input
                         {...field}
                         id={field.name}
+                        value={field.value ?? ""}
                         placeholder="e.g. https://www.domain.com"
                         aria-invalid={fieldState.invalid}
                         className="h-11"
